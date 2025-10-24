@@ -1,0 +1,10 @@
+.weather-container {
+  min-height: 100vh;
+  background-image: url('https://images.stockcake.com/public/d/0/d/d0d4b5d9-aae4-4746-bced-315a652f307f_large/dreamy-cloud-dawn-stockcake.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
